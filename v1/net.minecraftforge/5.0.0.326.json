@@ -1,0 +1,29 @@
+{
+    "+traits": [
+        "legacyFML"
+    ],
+    "formatVersion": 1,
+    "jarMods": [
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "951d5d3be6a187f7d8083ab272490b611b83178d",
+                    "size": 1495169,
+                    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.4.0-5.0.0.326/forge-1.4.0-5.0.0.326-universal.zip"
+                }
+            },
+            "name": "net.minecraftforge:forge:1.4.0-5.0.0.326:universal"
+        }
+    ],
+    "name": "Forge",
+    "order": 5,
+    "releaseTime": "2012-10-23T07:33:54+00:00",
+    "requires": [
+        {
+            "equals": "1.4",
+            "uid": "net.minecraft"
+        }
+    ],
+    "uid": "net.minecraftforge",
+    "version": "5.0.0.326"
+}
