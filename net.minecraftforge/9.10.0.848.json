@@ -2,6 +2,17 @@
     "+tweakers": [
         "cpw.mods.fml.common.launcher.FMLTweaker"
     ],
+    "conflicts": [
+        {
+            "uid": "net.neoforged"
+        },
+        {
+            "uid": "net.fabricmc.fabric-loader"
+        },
+        {
+            "uid": "org.quiltmc.quilt-loader"
+        }
+    ],
     "formatVersion": 1,
     "libraries": [
         {

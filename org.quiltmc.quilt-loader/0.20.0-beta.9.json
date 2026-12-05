@@ -2,6 +2,20 @@
     "+jvmArgs": [
         "-Dloader.disable_beacon=true"
     ],
+    "conflicts": [
+        {
+            "uid": "net.neoforged"
+        },
+        {
+            "uid": "net.minecraftforge"
+        },
+        {
+            "uid": "net.fabricmc.fabric-loader"
+        },
+        {
+            "uid": "com.mumfrey.liteloader"
+        }
+    ],
     "formatVersion": 1,
     "libraries": [
         {
