@@ -5,77 +5,64 @@
     "runtimes": [
         {
             "checksum": {
-                "hash": "4be835c1384c4bf1ebcb5c3bfe999ad2b1fe88ac",
+                "hash": "ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-beta",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:11:57+00:00",
+            "releaseTime": "2026-11-30T12:23:19+00:00",
             "runtimeOS": "linux-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/4be835c1384c4bf1ebcb5c3bfe999ad2b1fe88ac/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "71651340afda9fe593026fa7c56b1d9e2dbc1292",
+                "hash": "ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:24:16+00:00",
+            "releaseTime": "2026-11-30T12:19:35+00:00",
             "runtimeOS": "linux-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/71651340afda9fe593026fa7c56b1d9e2dbc1292/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "71651340afda9fe593026fa7c56b1d9e2dbc1292",
+                "hash": "ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma-snapshot",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:16:39+00:00",
+            "releaseTime": "2026-11-30T12:14:34+00:00",
             "runtimeOS": "linux-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/71651340afda9fe593026fa7c56b1d9e2dbc1292/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0/manifest.json",
             "vendor": "mojang",
             "version": {
-                "major": 17,
-                "minor": 0,
-                "name": "17.0.15",
-                "security": 15
-            }
-        },
-        {
-            "checksum": {
-                "hash": "b97df87cda091286ecfed13521733a94cbb4f95995b68e1a0265e1a30e767f76",
-                "type": "sha256"
-            },
-            "downloadType": "archive",
-            "name": "java-runtime-gamma-snapshot",
-            "packageType": "jre",
-            "releaseTime": "2026-11-13T10:42:10+00:00",
-            "runtimeOS": "linux-x86",
-            "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-linux_i686.zip",
-            "vendor": "azul",
-            "version": {
                 "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
+                "name": "17.0.21.1-1",
                 "security": 21
             }
         },
@@ -138,268 +125,315 @@
         },
         {
             "checksum": {
-                "hash": "b330c3b6040b6693ab2d39b3122fa397ebd2cf69",
+                "hash": "b97df87cda091286ecfed13521733a94cbb4f95995b68e1a0265e1a30e767f76",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-13T10:42:10+00:00",
+            "runtimeOS": "linux-x86",
+            "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-linux_i686.zip",
+            "vendor": "azul",
+            "version": {
+                "build": 1,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "d66ee8db7a3eca9896de6d1faf3e886a84c42862",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-beta",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:13:00+00:00",
+            "releaseTime": "2026-11-30T15:55:46+00:00",
             "runtimeOS": "mac-os-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/b330c3b6040b6693ab2d39b3122fa397ebd2cf69/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/d66ee8db7a3eca9896de6d1faf3e886a84c42862/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "b330c3b6040b6693ab2d39b3122fa397ebd2cf69",
+                "hash": "d66ee8db7a3eca9896de6d1faf3e886a84c42862",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:26:47+00:00",
+            "releaseTime": "2026-11-30T15:54:53+00:00",
             "runtimeOS": "mac-os-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/b330c3b6040b6693ab2d39b3122fa397ebd2cf69/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/d66ee8db7a3eca9896de6d1faf3e886a84c42862/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "b330c3b6040b6693ab2d39b3122fa397ebd2cf69",
+                "hash": "d66ee8db7a3eca9896de6d1faf3e886a84c42862",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma-snapshot",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:20:45+00:00",
+            "releaseTime": "2026-11-30T15:53:18+00:00",
             "runtimeOS": "mac-os-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/b330c3b6040b6693ab2d39b3122fa397ebd2cf69/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/d66ee8db7a3eca9896de6d1faf3e886a84c42862/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868",
+                "hash": "3f1400d21cf0e5c4ab38e9c884f27101e3dff916",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-alpha",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:26:07+00:00",
+            "releaseTime": "2026-11-30T15:54:19+00:00",
             "runtimeOS": "mac-os-arm64",
-            "url": "https://piston-meta.mojang.com/v1/packages/e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/3f1400d21cf0e5c4ab38e9c884f27101e3dff916/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868",
+                "hash": "3f1400d21cf0e5c4ab38e9c884f27101e3dff916",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-beta",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:26:07+00:00",
+            "releaseTime": "2026-11-30T15:54:19+00:00",
             "runtimeOS": "mac-os-arm64",
-            "url": "https://piston-meta.mojang.com/v1/packages/e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/3f1400d21cf0e5c4ab38e9c884f27101e3dff916/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868",
+                "hash": "3f1400d21cf0e5c4ab38e9c884f27101e3dff916",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:26:07+00:00",
+            "releaseTime": "2026-11-30T15:54:19+00:00",
             "runtimeOS": "mac-os-arm64",
-            "url": "https://piston-meta.mojang.com/v1/packages/e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/3f1400d21cf0e5c4ab38e9c884f27101e3dff916/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868",
+                "hash": "3f1400d21cf0e5c4ab38e9c884f27101e3dff916",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma-snapshot",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:18:33+00:00",
+            "releaseTime": "2026-11-30T15:52:44+00:00",
             "runtimeOS": "mac-os-arm64",
-            "url": "https://piston-meta.mojang.com/v1/packages/e0c8d5ccfe8cfb38075ff1b7f6352d7b03fd7868/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/3f1400d21cf0e5c4ab38e9c884f27101e3dff916/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "53058a37f481848f1654d26f9df73980501e0c73",
+                "hash": "00acaddd02e7d3799bacabb5e2480929983d20fd",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-alpha",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:27:55+00:00",
+            "releaseTime": "2026-11-30T12:21:57+00:00",
             "runtimeOS": "windows-arm64",
-            "url": "https://piston-meta.mojang.com/v1/packages/53058a37f481848f1654d26f9df73980501e0c73/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/00acaddd02e7d3799bacabb5e2480929983d20fd/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "53058a37f481848f1654d26f9df73980501e0c73",
+                "hash": "00acaddd02e7d3799bacabb5e2480929983d20fd",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-beta",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:27:55+00:00",
+            "releaseTime": "2026-11-30T12:21:57+00:00",
             "runtimeOS": "windows-arm64",
-            "url": "https://piston-meta.mojang.com/v1/packages/53058a37f481848f1654d26f9df73980501e0c73/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/00acaddd02e7d3799bacabb5e2480929983d20fd/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "53058a37f481848f1654d26f9df73980501e0c73",
+                "hash": "00acaddd02e7d3799bacabb5e2480929983d20fd",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:27:55+00:00",
+            "releaseTime": "2026-11-30T12:21:57+00:00",
             "runtimeOS": "windows-arm64",
-            "url": "https://piston-meta.mojang.com/v1/packages/53058a37f481848f1654d26f9df73980501e0c73/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/00acaddd02e7d3799bacabb5e2480929983d20fd/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "53058a37f481848f1654d26f9df73980501e0c73",
+                "hash": "00acaddd02e7d3799bacabb5e2480929983d20fd",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma-snapshot",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:22:21+00:00",
+            "releaseTime": "2026-11-30T12:17:41+00:00",
             "runtimeOS": "windows-arm64",
-            "url": "https://piston-meta.mojang.com/v1/packages/53058a37f481848f1654d26f9df73980501e0c73/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/00acaddd02e7d3799bacabb5e2480929983d20fd/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "89ce85ccb518c62e18b4b58d63399ba2d9611426",
+                "hash": "5d9c7ff216ad4caeb0da99fb306bc0195d594b6a",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-beta",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:10:49+00:00",
+            "releaseTime": "2026-11-30T12:24:50+00:00",
             "runtimeOS": "windows-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/89ce85ccb518c62e18b4b58d63399ba2d9611426/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/5d9c7ff216ad4caeb0da99fb306bc0195d594b6a/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "89ce85ccb518c62e18b4b58d63399ba2d9611426",
+                "hash": "5d9c7ff216ad4caeb0da99fb306bc0195d594b6a",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:28:47+00:00",
+            "releaseTime": "2026-11-30T12:22:29+00:00",
             "runtimeOS": "windows-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/89ce85ccb518c62e18b4b58d63399ba2d9611426/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/5d9c7ff216ad4caeb0da99fb306bc0195d594b6a/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
             "checksum": {
-                "hash": "89ce85ccb518c62e18b4b58d63399ba2d9611426",
+                "hash": "5d9c7ff216ad4caeb0da99fb306bc0195d594b6a",
                 "type": "sha1"
             },
             "downloadType": "manifest",
             "name": "java-runtime-gamma-snapshot",
             "packageType": "jre",
-            "releaseTime": "2025-05-19T08:23:14+00:00",
+            "releaseTime": "2026-11-30T12:18:23+00:00",
             "runtimeOS": "windows-x64",
-            "url": "https://piston-meta.mojang.com/v1/packages/89ce85ccb518c62e18b4b58d63399ba2d9611426/manifest.json",
+            "url": "https://piston-meta.mojang.com/v1/packages/5d9c7ff216ad4caeb0da99fb306bc0195d594b6a/manifest.json",
             "vendor": "mojang",
             "version": {
+                "build": 1,
+                "buildstr": "1",
                 "major": 17,
                 "minor": 0,
-                "name": "17.0.15",
-                "security": 15
+                "name": "17.0.21.1-1",
+                "security": 21
             }
         },
         {
