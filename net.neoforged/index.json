@@ -19,6 +19,33 @@
                 }
             ],
             "recommended": false,
+            "releaseTime": "2026-12-14T16:59:52.371018+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "1d724046ffbf8fb48bcb925c4fc684db0b87984f6e19aaa8b2a030455a8164f7",
+            "type": "beta",
+            "version": "26.4.0.32-beta"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                }
+            ],
+            "recommended": false,
             "releaseTime": "2026-12-13T20:03:31.889730+00:00",
             "requires": [
                 {
