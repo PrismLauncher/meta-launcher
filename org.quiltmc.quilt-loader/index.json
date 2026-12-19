@@ -19,6 +19,32 @@
                 }
             ],
             "recommended": false,
+            "releaseTime": "2026-12-19T15:02:14+00:00",
+            "requires": [
+                {
+                    "uid": "net.fabricmc.intermediary"
+                }
+            ],
+            "sha256": "ce279ab49adca99371cf06ad091e0f993543d0de19c4669a7b772863baaeb0e3",
+            "type": "beta",
+            "version": "0.31.0-beta.9"
+        },
+        {
+            "conflicts": [
+                {
+                    "uid": "net.neoforged"
+                },
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.fabricmc.fabric-loader"
+                },
+                {
+                    "uid": "com.mumfrey.liteloader"
+                }
+            ],
+            "recommended": false,
             "releaseTime": "2026-12-18T19:11:36+00:00",
             "requires": [
                 {
